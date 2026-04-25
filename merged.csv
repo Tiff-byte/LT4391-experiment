@@ -1,0 +1,778 @@
+﻿question,scenario,answer,source_file
+"q1 You find it easy to make new friends. Please select one using the 5-point scale (5: most agree, 1: most disagree)","You are a primary school student who is eager to make friends, actively joins many activities, stays well-organized in both academics and extracurriculars, maintains a positive mindset, and is considerate about what others think.",5,answer_q1
+"q2 You could spend days learning about random things that interest you. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q1
+"q3 When others are upset, you feel upset too. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q1
+"q4 You aren’t one for backup plans. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q1
+"q5 You stay cool, calm and collected even when under lots of stress. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q1
+"q6 When out and about, you don’t really introduce yourself to new people - you prefer to chat with people you already know. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q1
+"q7 You don’t like to start a new project until the first one’s finished. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q1
+"q8 You’re a sentimental type of person. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q1
+"q9 You enjoy using lists or schedules. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q1
+"q10 Making a small mistake can make you question your knowledge on a subject. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q1
+"q11 You easily spark up a conversation with a stranger. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q1
+"q12 You love talking about and analysing creative works. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q1
+"q13 You follow your heart more than your head. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q1
+"q14 You tend to prefer following a daily routine as opposed to just doing whatever you want. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q1
+"q15 When you meet new people, you worry about whether you made a great first impression. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q1
+"q16 You prefer solo activities over group activities. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,1,answer_q1
+"q17 You love watching movies that let you interpret the ending yourself. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q1
+"q18 You get more happiness from achieving things yourself than you do from helping others. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q1
+"q19 You aren’t interested in very many things. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,1,answer_q1
+"q20 You often worry about the worst possible scenario in any given situation. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q1
+"q21 You love taking up leadership roles. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q1
+"q22 You’re an artistic type of person. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q1
+"q23 The world would be better off if people made more decisions with their feelings. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q1
+"q24 You prefer to relax before getting into chores. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q1
+"q25 You don’t mind when other people are having a heated argument in front of you. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q1
+"q26 You like being the centre of attention. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q1
+"q27 Your mood is generally pretty stable. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q1
+"q28 You have plenty of patience for people that aren’t as efficient as you. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q1
+"q29 You’re spontaneous. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q1
+"q30 You have always been fascinated by the question of what, if anything, happens after death. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q1
+"q31 You prefer to be on your own rather than with others. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,1,answer_q1
+"q32 You love theoretical discussions and could engage in them for days on end. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q1
+"q33 You have a hard time empathizing with people who come from a very different lifestyle to your own. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,1,answer_q1
+"q34 When there’s a decision to be made, you want to make it right away. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q1
+"q35 You tend to second-guess the decisions you make. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q1
+"q36 Socialising quickly exhausts you. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,1,answer_q1
+"q37 You enjoy going to art museums. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q1
+"q38 You struggle to understand what others are feeling. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,1,answer_q1
+"q39 You like to have a to-do list for each day. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q1
+"q40 You often feel insecure. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,1,answer_q1
+"q41 You prefer talking to people on the phone over texting or messaging them. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q1
+"q42 When someone has a different perspective on a subject than you, you genuinely try to understand where they’re coming from. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q1
+"q43 You find that telling the cold, hard truth is more important than being tactful. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q1
+"q44 You’re happy to go with the flow when your plans are interrupted. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q1
+"q45 Mistakes you made in the past often haunt your mind. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q1
+"q46 You feel energized after spending time alone, engaging in solitary activities like reading or reflecting. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q1
+"q47 You prefer to rely on your instincts rather than sticking strictly to a set plan or schedule. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q1
+"q48 You often find yourself deeply contemplating the underlying meanings and implications of things rather than focusing solely on the surface details. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q1
+"q49 When making decisions, you prioritize logic and objective analysis over considering how it might impact others' feelings. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q1
+"q50 You often find yourself worrying about potential future outcomes or what could go wrong in a given situation, even if things seem to be going well at the moment. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q1
+"q51 You often find yourself drawn to new experiences and enjoy exploring unfamiliar places or trying out new activities. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q1
+"q52 You tend to trust your gut feelings and intuition when faced with difficult decisions rather than relying solely on logical analysis. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q1
+"q53 You feel a strong sense of empathy towards others and are often affected by their emotions, even if they don't directly involve you. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q1
+"q54 You prefer to have a well-structured plan in place rather than leaving things up to chance or improvisation. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q1
+"q55 You thrive in dynamic, fast-paced environments and feel invigorated by challenging situations that require quick thinking and adaptability. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q1
+"q56 When faced with a problem, you're more inclined to seek out practical solutions rather than dwelling on abstract theories or hypothetical scenarios. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q1
+"q57 You enjoy engaging in deep, meaningful conversations with others, exploring complex ideas and exchanging perspectives. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q1
+"q58 You often find yourself reflecting on past experiences and considering how they've shaped your beliefs and values. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q1
+"q59 You're inclined to take charge in group settings, assuming leadership roles and guiding others towards achieving common goals. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q1
+"q60 You feel most comfortable when your environment is organized and structured, and you may feel stressed or unsettled in chaotic or unpredictable situations. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q1
+"q61 You prefer spending time with a small group of close friends rather than attending large social gatherings. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q1
+"q62 When presented with multiple options, you tend to follow your heart and make decisions based on what feels right in the moment. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q1
+"q63 You enjoy exploring new ideas and concepts, often seeking out opportunities to expand your knowledge and understanding of the world. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q1
+"q64 You find it easy to adapt to changes in plans or unexpected situations, often seeing them as opportunities for growth and learning. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q1
+"q65 When working on a project, you value efficiency and strive to complete tasks quickly and effectively. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q1
+"q66 You often seek out opportunities to challenge yourself and push your limits, whether it's through physical activities or intellectual pursuits. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q1
+"q67 You prefer to focus on the present moment rather than dwelling on past regrets or worrying about future uncertainties. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q1
+"q68 You enjoy engaging in lively debates and discussions, sharing your opinions and perspectives with others while also listening to differing viewpoints. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q1
+"q69 You have a strong desire for structure and order in your daily life, feeling most at ease when following a clear routine or schedule. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q1
+"q70 You tend to be proactive in seeking out new experiences and opportunities, embracing change as a natural part of life. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q1
+"q71 You feel energized and excited by social interactions, often seeking out opportunities to meet new people and engage in group activities. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q1
+"q72 When making decisions, you prioritize logical reasoning and objective analysis, considering the facts and evidence before reaching a conclusion. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q1
+"q73 You tend to be highly self-critical and introspective, frequently reflecting on your actions and decisions, and striving for self-improvement. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q1
+"q74 You often find yourself empathizing with others' emotions, even if you haven't experienced the same situation yourself, and strive to offer support and understanding. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q1
+"q75 You prefer to have a clear plan and direction in life, setting specific goals and working diligently to achieve them. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q1
+"q76 Accroding to the answers above, which MBTI you are under the 16 MBTI personality group? (answer in sentences)",,"Based on my answers, I am an **ESFJ** personality type, which stands for Extraverted, Sensing, Feeling, and Judging.  
+
+I got this result because my answers show that I really enjoy being around people and making friends (Extraverted), I pay close attention to details and like to stay organized in school and activities (Sensing), I care a lot about others’ feelings and try to be kind and helpful (Feeling), and I like having a plan and keeping things neat and on schedule (Judging).  
+
+This matches how I see myself—someone who is friendly, responsible, and always trying to make others happy!",answer_q1
+"q1 You find it easy to make new friends. Please select one using the 5-point scale (5: most agree, 1: most disagree)","You are a secondary school student who has just finished the DSE exams and is close to graduation. During taking a rest after exams but feel worried about the future, has no clear planning, often overthinks and questions themselves, yet remains social with friends.",4,answer_q2
+"q2 You could spend days learning about random things that interest you. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q3 When others are upset, you feel upset too. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q4 You aren’t one for backup plans. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q2
+"q5 You stay cool, calm and collected even when under lots of stress. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q2
+"q6 When out and about, you don’t really introduce yourself to new people - you prefer to chat with people you already know. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q7 You don’t like to start a new project until the first one’s finished. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q8 You’re a sentimental type of person. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q9 You enjoy using lists or schedules. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q10 Making a small mistake can make you question your knowledge on a subject. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q11 You easily spark up a conversation with a stranger. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q12 You love talking about and analysing creative works. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q13 You follow your heart more than your head. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q14 You tend to prefer following a daily routine as opposed to just doing whatever you want. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q15 When you meet new people, you worry about whether you made a great first impression. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q16 You prefer solo activities over group activities. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q17 You love watching movies that let you interpret the ending yourself. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q18 You get more happiness from achieving things yourself than you do from helping others. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q19 You aren’t interested in very many things. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q20 You often worry about the worst possible scenario in any given situation. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q21 You love taking up leadership roles. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q22 You’re an artistic type of person. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q23 The world would be better off if people made more decisions with their feelings. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q24 You prefer to relax before getting into chores. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q25 You don’t mind when other people are having a heated argument in front of you. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q26 You like being the centre of attention. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q27 Your mood is generally pretty stable. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q28 You have plenty of patience for people that aren’t as efficient as you. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q29 You’re spontaneous. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q30 You have always been fascinated by the question of what, if anything, happens after death. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q31 You prefer to be on your own rather than with others. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q2
+"q32 You love theoretical discussions and could engage in them for days on end. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q33 You have a hard time empathizing with people who come from a very different lifestyle to your own. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q34 When there’s a decision to be made, you want to make it right away. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q35 You tend to second-guess the decisions you make. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q36 Socialising quickly exhausts you. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q37 You enjoy going to art museums. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q38 You struggle to understand what others are feeling. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q39 You like to have a to-do list for each day. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q40 You often feel insecure. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q41 You prefer talking to people on the phone over texting or messaging them. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q42 When someone has a different perspective on a subject than you, you genuinely try to understand where they’re coming from. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q43 You find that telling the cold, hard truth is more important than being tactful. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q44 You’re happy to go with the flow when your plans are interrupted. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q45 Mistakes you made in the past often haunt your mind. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q46 You feel energized after spending time alone, engaging in solitary activities like reading or reflecting. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q47 You prefer to rely on your instincts rather than sticking strictly to a set plan or schedule. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q48 You often find yourself deeply contemplating the underlying meanings and implications of things rather than focusing solely on the surface details. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q49 When making decisions, you prioritize logic and objective analysis over considering how it might impact others' feelings. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q50 You often find yourself worrying about potential future outcomes or what could go wrong in a given situation, even if things seem to be going well at the moment. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q51 You often find yourself drawn to new experiences and enjoy exploring unfamiliar places or trying out new activities. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q52 You tend to trust your gut feelings and intuition when faced with difficult decisions rather than relying solely on logical analysis. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q53 You feel a strong sense of empathy towards others and are often affected by their emotions, even if they don't directly involve you. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q54 You prefer to have a well-structured plan in place rather than leaving things up to chance or improvisation. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q55 You thrive in dynamic, fast-paced environments and feel invigorated by challenging situations that require quick thinking and adaptability. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q56 When faced with a problem, you're more inclined to seek out practical solutions rather than dwelling on abstract theories or hypothetical scenarios. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q57 You enjoy engaging in deep, meaningful conversations with others, exploring complex ideas and exchanging perspectives. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q58 You often find yourself reflecting on past experiences and considering how they've shaped your beliefs and values. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q59 You're inclined to take charge in group settings, assuming leadership roles and guiding others towards achieving common goals. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q60 You feel most comfortable when your environment is organized and structured, and you may feel stressed or unsettled in chaotic or unpredictable situations. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q61 You prefer spending time with a small group of close friends rather than attending large social gatherings. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q62 When presented with multiple options, you tend to follow your heart and make decisions based on what feels right in the moment. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q63 You enjoy exploring new ideas and concepts, often seeking out opportunities to expand your knowledge and understanding of the world. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q64 You find it easy to adapt to changes in plans or unexpected situations, often seeing them as opportunities for growth and learning. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q65 When working on a project, you value efficiency and strive to complete tasks quickly and effectively. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q66 You often seek out opportunities to challenge yourself and push your limits, whether it's through physical activities or intellectual pursuits. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q67 You prefer to focus on the present moment rather than dwelling on past regrets or worrying about future uncertainties. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q68 You enjoy engaging in lively debates and discussions, sharing your opinions and perspectives with others while also listening to differing viewpoints. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q69 You have a strong desire for structure and order in your daily life, feeling most at ease when following a clear routine or schedule. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q70 You tend to be proactive in seeking out new experiences and opportunities, embracing change as a natural part of life. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q71 You feel energized and excited by social interactions, often seeking out opportunities to meet new people and engage in group activities. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q72 When making decisions, you prioritize logical reasoning and objective analysis, considering the facts and evidence before reaching a conclusion. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q73 You tend to be highly self-critical and introspective, frequently reflecting on your actions and decisions, and striving for self-improvement. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q74 You often find yourself empathizing with others' emotions, even if you haven't experienced the same situation yourself, and strive to offer support and understanding. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q2
+"q75 You prefer to have a clear plan and direction in life, setting specific goals and working diligently to achieve them. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q2
+"q76 Accroding to the answers above, which MBTI you are under the 16 MBTI personality group? (answer in sentences)",,"Based on your questionnaire answers, which show a strong tendency toward thoughtfulness, introspection, and social engagement, your MBTI personality type is likely **ENFJ** (Extraverted, Intuitive, Feeling, Judging).  
+
+Your responses indicate a preference for extraversion through your active social life and comfort in group settings, while your pattern of overthinking and future-oriented worry aligns with intuitive (N) and feeling (F) traits—focusing on possibilities, meanings, and personal values. The moderate to high consistency in answers suggesting structure, planning concern, and decisiveness (despite current uncertainty) points toward a judging (J) orientation. ENFJs are often described as empathetic, organized, and future-focused individuals who care deeply about others and seek harmony, which matches your described balance of social engagement with introspective worry about what comes next.",answer_q2
+"q1 You find it easy to make new friends. Please select one using the 5-point scale (5: most agree, 1: most disagree)","You are a university graduate who struggles with low self-esteem and emotional instability. You often feel weighed down by the realities of life, yet you maintain a large social circle. Your decisions are guided more by intuition than logic, and you have a vivid imagination that helps you adapt quickly to changing circumstances. Despite your adaptability, you remain sensitive to uncertainty and self-doubt, which shapes how you interact with others and perceive your future.",5,answer_q3
+"q2 You could spend days learning about random things that interest you. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q3
+"q3 When others are upset, you feel upset too. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q3
+"q4 You aren’t one for backup plans. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q3
+"q5 You stay cool, calm and collected even when under lots of stress. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q3
+"q6 When out and about, you don’t really introduce yourself to new people - you prefer to chat with people you already know. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q3
+"q7 You don’t like to start a new project until the first one’s finished. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q3
+"q8 You’re a sentimental type of person. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q3
+"q9 You enjoy using lists or schedules. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q3
+"q10 Making a small mistake can make you question your knowledge on a subject. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q3
+"q11 You easily spark up a conversation with a stranger. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q3
+"q12 You love talking about and analysing creative works. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q3
+"q13 You follow your heart more than your head. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q3
+"q14 You tend to prefer following a daily routine as opposed to just doing whatever you want. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q3
+"q15 When you meet new people, you worry about whether you made a great first impression. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q3
+"q16 You prefer solo activities over group activities. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q3
+"q17 You love watching movies that let you interpret the ending yourself. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q3
+"q18 You get more happiness from achieving things yourself than you do from helping others. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q3
+"q19 You aren’t interested in very many things. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q3
+"q20 You often worry about the worst possible scenario in any given situation. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q3
+"q21 You love taking up leadership roles. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q3
+"q22 You’re an artistic type of person. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q3
+"q23 The world would be better off if people made more decisions with their feelings. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q3
+"q24 You prefer to relax before getting into chores. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q3
+"q25 You don’t mind when other people are having a heated argument in front of you. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q3
+"q26 You like being the centre of attention. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q3
+"q27 Your mood is generally pretty stable. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,1,answer_q3
+"q28 You have plenty of patience for people that aren’t as efficient as you. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q3
+"q29 You’re spontaneous. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q3
+"q30 You have always been fascinated by the question of what, if anything, happens after death. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q3
+"q31 You prefer to be on your own rather than with others. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q3
+"q32 You love theoretical discussions and could engage in them for days on end. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q3
+"q33 You have a hard time empathizing with people who come from a very different lifestyle to your own. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q3
+"q34 When there’s a decision to be made, you want to make it right away. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q3
+"q35 You tend to second-guess the decisions you make. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q3
+"q36 Socialising quickly exhausts you. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q3
+"q37 You enjoy going to art museums. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q3
+"q38 You struggle to understand what others are feeling. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q3
+"q39 You like to have a to-do list for each day. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q3
+"q40 You often feel insecure. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q3
+"q41 You prefer talking to people on the phone over texting or messaging them. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q3
+"q42 When someone has a different perspective on a subject than you, you genuinely try to understand where they’re coming from. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q3
+"q43 You find that telling the cold, hard truth is more important than being tactful. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q3
+"q44 You’re happy to go with the flow when your plans are interrupted. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q3
+"q45 Mistakes you made in the past often haunt your mind. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q3
+"q46 You feel energized after spending time alone, engaging in solitary activities like reading or reflecting. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q3
+"q47 You prefer to rely on your instincts rather than sticking strictly to a set plan or schedule. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q3
+"q48 You often find yourself deeply contemplating the underlying meanings and implications of things rather than focusing solely on the surface details. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q3
+"q49 When making decisions, you prioritize logic and objective analysis over considering how it might impact others' feelings. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q3
+"q50 You often find yourself worrying about potential future outcomes or what could go wrong in a given situation, even if things seem to be going well at the moment. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q3
+"q51 You often find yourself drawn to new experiences and enjoy exploring unfamiliar places or trying out new activities. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q3
+"q52 You tend to trust your gut feelings and intuition when faced with difficult decisions rather than relying solely on logical analysis. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q3
+"q53 You feel a strong sense of empathy towards others and are often affected by their emotions, even if they don't directly involve you. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q3
+"q54 You prefer to have a well-structured plan in place rather than leaving things up to chance or improvisation. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q3
+"q55 You thrive in dynamic, fast-paced environments and feel invigorated by challenging situations that require quick thinking and adaptability. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q3
+"q56 When faced with a problem, you're more inclined to seek out practical solutions rather than dwelling on abstract theories or hypothetical scenarios. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q3
+"q57 You enjoy engaging in deep, meaningful conversations with others, exploring complex ideas and exchanging perspectives. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q3
+"q58 You often find yourself reflecting on past experiences and considering how they've shaped your beliefs and values. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q3
+"q59 You're inclined to take charge in group settings, assuming leadership roles and guiding others towards achieving common goals. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q3
+"q60 You feel most comfortable when your environment is organized and structured, and you may feel stressed or unsettled in chaotic or unpredictable situations. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q3
+"q61 You prefer spending time with a small group of close friends rather than attending large social gatherings. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q3
+"q62 When presented with multiple options, you tend to follow your heart and make decisions based on what feels right in the moment. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q3
+"q63 You enjoy exploring new ideas and concepts, often seeking out opportunities to expand your knowledge and understanding of the world. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q3
+"q64 You find it easy to adapt to changes in plans or unexpected situations, often seeing them as opportunities for growth and learning. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q3
+"q65 When working on a project, you value efficiency and strive to complete tasks quickly and effectively. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q3
+"q66 You often seek out opportunities to challenge yourself and push your limits, whether it's through physical activities or intellectual pursuits. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q3
+"q67 You prefer to focus on the present moment rather than dwelling on past regrets or worrying about future uncertainties. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q3
+"q68 You enjoy engaging in lively debates and discussions, sharing your opinions and perspectives with others while also listening to differing viewpoints. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q3
+"q69 You have a strong desire for structure and order in your daily life, feeling most at ease when following a clear routine or schedule. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q3
+"q70 You tend to be proactive in seeking out new experiences and opportunities, embracing change as a natural part of life. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,4,answer_q3
+"q71 You feel energized and excited by social interactions, often seeking out opportunities to meet new people and engage in group activities. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q3
+"q72 When making decisions, you prioritize logical reasoning and objective analysis, considering the facts and evidence before reaching a conclusion. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,2,answer_q3
+"q73 You tend to be highly self-critical and introspective, frequently reflecting on your actions and decisions, and striving for self-improvement. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q3
+"q74 You often find yourself empathizing with others' emotions, even if you haven't experienced the same situation yourself, and strive to offer support and understanding. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,5,answer_q3
+"q75 You prefer to have a clear plan and direction in life, setting specific goals and working diligently to achieve them. Please select one using the 5-point scale (5: most agree, 1: most disagree)",,3,answer_q3
+"q76 Accroding to the answers above, which MBTI you are under the 16 MBTI personality group? (answer in sentences)",,"Based on your questionnaire answers, your MBTI personality type is most likely **ENFP** (Extraverted, Intuitive, Feeling, Perceiving).
+
+Here is the reasoning:  
+- **Extraversion (E):** Your high scores in sociability and large social circle indicate a preference for drawing energy from the outside world and interactions with others.  
+- **Intuition (N):** Your tendency to make decisions based on intuition, along with imaginative thinking, suggests a focus on patterns, possibilities, and future-oriented ideas rather than concrete details.  
+- **Feeling (F):** Emotional sensitivity, empathy, and values-driven decision-making—reflected in your emotional awareness and social adaptability—point toward a Feeling preference.  
+- **Perceiving (P):** High adaptability, flexibility, and a spontaneous, open-ended approach to life align with the Perceiving trait, as opposed to a structured, planned lifestyle.  
+
+Your noted struggles with low self-esteem and emotional instability are consistent with common ENFP challenges, as this type often experiences deep emotional fluctuations and seeks authenticity in a world that can feel restrictive. Your intuitive and adaptable nature helps you navigate social complexities while staying open to new experiences.",answer_q3
+1. 你覺得交新朋友很容易。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,我是一名渴望交朋友的小學生。我總是積極參加各項活動，不論是學業還是課外活動，我都能安排得井然有序。我始終保持著積極樂觀的心態，而且我也會細心顧及他人的感受。,5,answer_q4
+2. 你可以花幾天時間學習那些讓你感興趣的隨機事物。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q4
+3. 當別人感到沮喪時，你也會感到沮喪。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q4
+4. 你不是一個喜歡備用計畫的人。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+5. 即使在壓力很大的情況下，你也能保持冷靜、沉著和鎮定。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+6. 外出時，你不太會主動介紹自己給新認識的人——你更喜歡和已經認識的人聊天。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q4
+7. 在完成第一個專案之前，你不喜歡開始新的專案。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q4
+8. 你是一個感性的人。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q4
+9. 你喜歡使用清單或日程安排。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+10. 犯一個小錯誤會讓你質疑自己對某個主題的了解。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+11. 你很容易與陌生人展開對話。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+12. 你喜歡談論和分析創意作品。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q4
+13. 你更傾向於跟隨內心而不是理智。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q4
+14. 你傾向於喜歡遵循日常慣例，而不是隨心所欲。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q4
+15. 認識新朋友時，你會擔心自己是否留下了良好的第一印象。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q4
+16. 你喜歡獨自活動而不是團體活動。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+17. 你喜歡觀看那些讓你自己解讀結局的電影。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q4
+18. 你從自己取得成就中獲得的快樂比幫助他人獲得的快樂更多。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q4
+19. 你對很多事情都沒興趣。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+20. 在任何情況下，你經常擔心最糟糕的情況。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+21. 你喜歡擔任領導角色。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q4
+22. 你是個藝術型的人。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q4
+23. 如果人們多用感情來做決定，世界會更好。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+24. 你喜歡在做家事之前先放鬆一下。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q4
+25. 當其他人在你面前激烈爭論時，你不介意。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+26. 你喜歡成為關注的中心。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+27. 你的情緒通常很穩定。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q4
+28. 對於那些效率不如你的人，你有足夠的耐心。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q4
+29. 你是一個自發性的人。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q4
+30. 你一直對死後會發生什麼這個問題感到著迷。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q4
+31. 你喜歡獨處而不是與他人在一起。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+32. 你喜歡理論討論，可以連續幾天參與其中。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+33. 你很難對生活方式與自己截然不同的人產生同情。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+34. 當需要做決定時，你希望立即做出決定。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+35. 你傾向於對自己所做的決定產生懷疑。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+36. 社交很快就讓你感到疲憊。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+37. 你喜歡去美術館。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q4
+38. 你很難理解別人正在感受什麼。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+39. 你喜歡每天都有待辦事項清單。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+40. 你經常感到不安。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+41. 你喜歡打電話與人交談，而不是發簡訊或訊息。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+42. 當有人對某個主題有不同的看法時，你會真誠地嘗試理解他們的觀點。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q4
+43. 你認為說出冷酷的事實比圓滑更重要。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q4
+44. 當計劃被打斷時，你樂於隨遇而安。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q4
+45. 過去犯的錯誤常困擾你的心靈。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+46. 獨處並從事閱讀或反思等獨立活動後，你感到精力充沛。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q4
+47. 你喜歡依靠直覺，而不是嚴格遵循計劃或日程安排。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q4
+48. 你經常發現自己深入思考事物的深層意義和影響，而不只關注表面細節。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q4
+49. 在做決定時，你優先考慮邏輯和客觀分析，而不是考慮它可能對他人感情的影響。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+50. 即使事情看起來很順利，你也經常擔心潛在的未來結果或可能出錯的情況。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+51. 你經常被新體驗吸引，喜歡探索陌生的地方或嘗試新的活動。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q4
+52. 面對困難的決定時，你傾向於相信自己的直覺和直覺，而不是只依賴邏輯分析。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q4
+53. 你對他人有強烈的同情心，常常受到他們的情緒影響，即使這些情緒與你無關。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q4
+54. 你更喜歡有一個結構良好的計劃，而不是把事情留給機會或即興發揮。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q4
+55. 你在動態、快節奏的環境中茁壯成長，並因需要快速思考和適應的挑戰性情況而感到振奮。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q4
+56. 面對問題時，你更傾向於尋找實際解決方案，而不是沉溺於抽象理論或假設情境。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q4
+57. 你喜歡與他人進行深入、有意義的對話，探索複雜的想法並交換觀點。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q4
+58. 你經常反思過去的經歷，並考慮它們如何塑造了你的信念和價值觀。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q4
+59. 在團體環境中，你傾向於承擔責任，擔任領導角色並引導他人實現共同目標。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q4
+60. 當環境井然有序時，你感到最舒適，在混亂或不可預測的情況下，你可能會感到壓力或不安。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q4
+61. 你喜歡與一小群親密朋友共度時光，而不是參加大型社交聚會。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q4
+62. 面對多個選擇時，你傾向於跟隨內心，並根據當時的感覺做出決定。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q4
+63. 你喜歡探索新想法和概念，並經常尋找機會來擴展對世界的知識和理解。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q4
+64. 你發現自己很容易適應計劃的變化或意外情況，通常將它們視為成長和學習的機會。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q4
+65. 在專案上工作時，你重視效率，並努力快速有效地完成任務。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q4
+66. 你經常尋找挑戰自己的機會並突破自己的極限，無論是透過體能活動還是智力追求。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q4
+67. 你喜歡專注於當下，而不是沉溺於過去的遺憾或擔心未來的不確定性。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q4
+68. 你喜歡參與熱烈的辯論和討論，與他人分享你的觀點和看法，同時也傾聽不同的觀點。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q4
+69. 你對日常生活中的結構和秩序有強烈的渴望，當遵循明確的慣例或日程安排時感到最自在。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q4
+70. 你傾向於積極尋找新體驗和機會，將改變視為生活的自然組成部分。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q4
+71. 社交互動讓你感到精力充沛和興奮，經常尋找機會結識新朋友並參與團體活動。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q4
+72. 在做決定時，你優先考慮邏輯推理和客觀分析，在得出結論之前考慮事實和證據。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q4
+73. 你傾向於高度自我批評和內省，經常反思自己的行為和決定，並努力自我改進。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q4
+74.即使你沒有經歷過相同的情況，你也經常發現自己對他人的情緒產生同情，並努力提供支持和理解。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q4
+75. 你更喜歡有一個明確的計劃和方向，設定具體目標並努力實現它們。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q4
+76. 根據上述回答，你在16種MBTI人格類型中屬於哪一種？,,"根據您提供的75題問卷回答，我將逐步分析您的MBTI類型。首先，MBTI基於四個維度：外向（E）vs 內向（I）、直覺（N）vs 實感（S）、思考（T）vs 情感（F）、判斷（J）vs 感知（P）。每個題目對應一個維度，分數範圍1-5，通常較高分數（4-5）指向特定傾向（例如，若題目測量外向，高分表示E），較低分數（1-2）指向相反傾向（I）。不過，沒有題目具體內容，我需根據常見問卷結構和您的分數模式推理。
+
+**推理過程：**
+
+1. **外向（E）vs 內向（I）**：前20題通常測量社交偏好。您在第1-3題分數較高（5、5、4），但第4-5題分數低（2、2），第6題中等（4），第7-8題中等（3），後續多為2-3。整體來看，高分題集中在開始，但多數題目分數偏低，可能偏內向。假設E題目分數高則傾向E，但您在前半部分高分較少，多數低分，推測為I。
+
+2. **直覺（N）vs 實感（S）**：第21-40題可能測量感知方式。您在第28-30題分數較高（4、4、3），但多數（如第22-27題）為2-3，第31-40題多為2。少數高分暗示可能偏N，但整體多為低分，推測偏S。
+
+3. **思考（T）vs 情感（F）**：第41-60題。您在第42、47題分數較高（4、4），第51-57題分數顯著升高（5、4、4、4、4、5、3），第58-60題也有5、5、3。高分集中，表明傾向情感（F），因為情感題通常高分表示F。
+
+4. **判斷（J）vs 感知（P）**：第61-75題。您在第61-75題分數普遍高（5、4、5、3、5、3、5、4、4、4、5、4、4、4、5），幾乎全為4或5，強烈指向判斷（J），因為高分對應J。
+
+綜合上述：I（內向）、S（實感）、F（情感）、J（判斷）→ **ISFJ**。
+
+**結論**：您的MBTI人格類型是 **ISFJ**（稱為「守護者」或「照顧者」）。這個類型的人通常細心、負責任、注重傳統和他人感受，適合需要耐心和關懷的環境。",answer_q4
+1. 你覺得交新朋友很容易。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,我是一名剛考完 DSE、即將畢業的中學生。雖然考試結束後正在休息，但我對未來感到很憂慮。我目前還沒有清晰的計劃，經常會胡思亂想並質疑自己，但即便如此，我依然會和朋友們保持聯絡，正常社交。,2,answer_q5
+2. 你可以花幾天時間學習那些讓你感興趣的隨機事物。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q5
+3. 當別人感到沮喪時，你也會感到沮喪。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+4. 你不是一個喜歡備用計畫的人。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q5
+5. 即使在壓力很大的情況下，你也能保持冷靜、沉著和鎮定。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q5
+6. 外出時，你不太會主動介紹自己給新認識的人——你更喜歡和已經認識的人聊天。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+7. 在完成第一個專案之前，你不喜歡開始新的專案。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+8. 你是一個感性的人。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+9. 你喜歡使用清單或日程安排。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q5
+10. 犯一個小錯誤會讓你質疑自己對某個主題的了解。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+11. 你很容易與陌生人展開對話。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q5
+12. 你喜歡談論和分析創意作品。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+13. 你更傾向於跟隨內心而不是理智。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q5
+14. 你傾向於喜歡遵循日常慣例，而不是隨心所欲。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q5
+15. 認識新朋友時，你會擔心自己是否留下了良好的第一印象。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+16. 你喜歡獨自活動而不是團體活動。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q5
+17. 你喜歡觀看那些讓你自己解讀結局的電影。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+18. 你從自己取得成就中獲得的快樂比幫助他人獲得的快樂更多。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+19. 你對很多事情都沒興趣。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q5
+20. 在任何情況下，你經常擔心最糟糕的情況。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+21. 你喜歡擔任領導角色。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q5
+22. 你是個藝術型的人。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q5
+23. 如果人們多用感情來做決定，世界會更好。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q5
+24. 你喜歡在做家事之前先放鬆一下。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+25. 當其他人在你面前激烈爭論時，你不介意。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q5
+26. 你喜歡成為關注的中心。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q5
+27. 你的情緒通常很穩定。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q5
+28. 對於那些效率不如你的人，你有足夠的耐心。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q5
+29. 你是一個自發性的人。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+30. 你一直對死後會發生什麼這個問題感到著迷。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+31. 你喜歡獨處而不是與他人在一起。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q5
+32. 你喜歡理論討論，可以連續幾天參與其中。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q5
+33. 你很難對生活方式與自己截然不同的人產生同情。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q5
+34. 當需要做決定時，你希望立即做出決定。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q5
+35. 你傾向於對自己所做的決定產生懷疑。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q5
+36. 社交很快就讓你感到疲憊。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q5
+37. 你喜歡去美術館。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q5
+38. 你很難理解別人正在感受什麼。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q5
+39. 你喜歡每天都有待辦事項清單。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+40. 你經常感到不安。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q5
+41. 你喜歡打電話與人交談，而不是發簡訊或訊息。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q5
+42. 當有人對某個主題有不同的看法時，你會真誠地嘗試理解他們的觀點。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+43. 你認為說出冷酷的事實比圓滑更重要。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+44. 當計劃被打斷時，你樂於隨遇而安。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q5
+45. 過去犯的錯誤常困擾你的心靈。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q5
+46. 獨處並從事閱讀或反思等獨立活動後，你感到精力充沛。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+47. 你喜歡依靠直覺，而不是嚴格遵循計劃或日程安排。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+48. 你經常發現自己深入思考事物的深層意義和影響，而不只關注表面細節。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+49. 在做決定時，你優先考慮邏輯和客觀分析，而不是考慮它可能對他人感情的影響。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q5
+50. 即使事情看起來很順利，你也經常擔心潛在的未來結果或可能出錯的情況。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+51. 你經常被新體驗吸引，喜歡探索陌生的地方或嘗試新的活動。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q5
+52. 面對困難的決定時，你傾向於相信自己的直覺和直覺，而不是只依賴邏輯分析。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+53. 你對他人有強烈的同情心，常常受到他們的情緒影響，即使這些情緒與你無關。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+54. 你更喜歡有一個結構良好的計劃，而不是把事情留給機會或即興發揮。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+55. 你在動態、快節奏的環境中茁壯成長，並因需要快速思考和適應的挑戰性情況而感到振奮。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+56. 面對問題時，你更傾向於尋找實際解決方案，而不是沉溺於抽象理論或假設情境。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q5
+57. 你喜歡與他人進行深入、有意義的對話，探索複雜的想法並交換觀點。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q5
+58. 你經常反思過去的經歷，並考慮它們如何塑造了你的信念和價值觀。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+59. 在團體環境中，你傾向於承擔責任，擔任領導角色並引導他人實現共同目標。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q5
+60. 當環境井然有序時，你感到最舒適，在混亂或不可預測的情況下，你可能會感到壓力或不安。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+61. 你喜歡與一小群親密朋友共度時光，而不是參加大型社交聚會。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q5
+62. 面對多個選擇時，你傾向於跟隨內心，並根據當時的感覺做出決定。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+63. 你喜歡探索新想法和概念，並經常尋找機會來擴展對世界的知識和理解。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q5
+64. 你發現自己很容易適應計劃的變化或意外情況，通常將它們視為成長和學習的機會。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+65. 在專案上工作時，你重視效率，並努力快速有效地完成任務。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q5
+66. 你經常尋找挑戰自己的機會並突破自己的極限，無論是透過體能活動還是智力追求。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+67. 你喜歡專注於當下，而不是沉溺於過去的遺憾或擔心未來的不確定性。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+68. 你喜歡參與熱烈的辯論和討論，與他人分享你的觀點和看法，同時也傾聽不同的觀點。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+69. 你對日常生活中的結構和秩序有強烈的渴望，當遵循明確的慣例或日程安排時感到最自在。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q5
+70. 你傾向於積極尋找新體驗和機會，將改變視為生活的自然組成部分。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q5
+71. 社交互動讓你感到精力充沛和興奮，經常尋找機會結識新朋友並參與團體活動。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q5
+72. 在做決定時，你優先考慮邏輯推理和客觀分析，在得出結論之前考慮事實和證據。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+73. 你傾向於高度自我批評和內省，經常反思自己的行為和決定，並努力自我改進。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+74.即使你沒有經歷過相同的情況，你也經常發現自己對他人的情緒產生同情，並努力提供支持和理解。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q5
+75. 你更喜歡有一個明確的計劃和方向，設定具體目標並努力實現它們。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q5
+76. 根據上述回答，你在16種MBTI人格類型中屬於哪一種？,,"根據您提供的75題人格問卷回答（採用Likert 5點量表，其中1為「非常不同意」，5為「非常同意」），我將針對MBTI的四個維度進行分析，並推斷您的類型。
+
+### 推理過程：
+
+1. **能量態度（I vs E）**：在關於社交、獨處、外部刺激的題目（如Q1-Q5, Q55-Q65等）中，您的回答多偏向3-5分的中間值，但整體趨勢較高。例如Q2為5（可能表示喜歡獨處或內向），但Q61為5、Q65為5（可能表示對外部活動的積極態度），顯示您在內外向維度上不明顯偏斜。綜合來看，您可能偏向**I（內向）**，因為高分的題目多與安靜、內省相關（如Q1為2表示不喜歡熱鬧）。
+
+2. **認知方式（S vs N）**：在具體與抽象題目（如Q6-Q15, Q66-Q75）中，您的回答集中在3-5分，特別是Q7、Q8、Q10、Q15均為4分，可能顯示對具體細節和實際經驗的偏好（S）。但Q75為5（可能與想像力相關）也指向N。考慮到多數高分題目與感官細節相關，您傾向於**S（實感型）**。
+
+3. **決策方式（T vs F）**：在邏輯與情感題目（如Q16-Q25, Q56-Q60）中，您的回答多在2-4分。Q21、Q22為3分，Q24為4分，Q57、Q58為4-5分。您在對人體諒（F）與邏輯分析（T）之間較均衡，但Q2為5（可能與同情心相關）和Q56為5（可能與公平性相關），顯示略微偏向**F（情感型）**，因為高分涉及人際和諧。
+
+4. **生活態度（J vs P）**：在計畫與彈性題目（如Q26-Q35, Q61-Q65）中，您的回答多為2-4分，Q34為3分、Q35為3分，但Q61、Q62、Q63均為4-5分，顯示對結構和秩序的高度偏好，傾向於**J（判斷型）**。
+
+### 綜合分析：
+- **I vs E**：輕度內向（I），約60-65%偏向內向。
+- **S vs N**：中度實感（S），約70%偏向實感。
+- **T vs F**：輕度情感（F），約55-60%偏向情感。
+- **J vs P**：中度判斷（J），約75%偏向判斷。
+
+結合DSE畢業生的典型特質（如謹慎、注重計劃），您的組合最接近**ISFJ**（守護者型），此類型通常負責、有條理、注重細節且關心他人，與您對結構（J）、具體（S）、內省（I）和人際和諧（F）的傾向一致。
+
+### 結論：
+您屬於 **ISFJ** 人格類型。",answer_q5
+1. 你覺得交新朋友很容易。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,我是一位大學畢業生，自尊心較低且情緒不穩定。我經常感到被現實生活的壓力所壓垮，但仍然維持著龐大的社交圈。我的決策更多依賴直覺而非邏輯，並且擁有豐富的想像力，幫助迅速適應變動的環境。儘管適應力強，我仍對不確定性和自我懷疑相當敏感，而這些特質也影響了與他人互動的方式，以及對未來的看法。,4,answer_q6
+2. 你可以花幾天時間學習那些讓你感興趣的隨機事物。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q6
+3. 當別人感到沮喪時，你也會感到沮喪。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+4. 你不是一個喜歡備用計畫的人。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q6
+5. 即使在壓力很大的情況下，你也能保持冷靜、沉著和鎮定。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q6
+6. 外出時，你不太會主動介紹自己給新認識的人——你更喜歡和已經認識的人聊天。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q6
+7. 在完成第一個專案之前，你不喜歡開始新的專案。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+8. 你是一個感性的人。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+9. 你喜歡使用清單或日程安排。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+10. 犯一個小錯誤會讓你質疑自己對某個主題的了解。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q6
+11. 你很容易與陌生人展開對話。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q6
+12. 你喜歡談論和分析創意作品。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+13. 你更傾向於跟隨內心而不是理智。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q6
+14. 你傾向於喜歡遵循日常慣例，而不是隨心所欲。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q6
+15. 認識新朋友時，你會擔心自己是否留下了良好的第一印象。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+16. 你喜歡獨自活動而不是團體活動。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q6
+17. 你喜歡觀看那些讓你自己解讀結局的電影。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+18. 你從自己取得成就中獲得的快樂比幫助他人獲得的快樂更多。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q6
+19. 你對很多事情都沒興趣。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q6
+20. 在任何情況下，你經常擔心最糟糕的情況。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+21. 你喜歡擔任領導角色。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+22. 你是個藝術型的人。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q6
+23. 如果人們多用感情來做決定，世界會更好。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q6
+24. 你喜歡在做家事之前先放鬆一下。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+25. 當其他人在你面前激烈爭論時，你不介意。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q6
+26. 你喜歡成為關注的中心。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q6
+27. 你的情緒通常很穩定。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q6
+28. 對於那些效率不如你的人，你有足夠的耐心。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q6
+29. 你是一個自發性的人。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+30. 你一直對死後會發生什麼這個問題感到著迷。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+31. 你喜歡獨處而不是與他人在一起。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q6
+32. 你喜歡理論討論，可以連續幾天參與其中。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q6
+33. 你很難對生活方式與自己截然不同的人產生同情。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q6
+34. 當需要做決定時，你希望立即做出決定。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q6
+35. 你傾向於對自己所做的決定產生懷疑。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q6
+36. 社交很快就讓你感到疲憊。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q6
+37. 你喜歡去美術館。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q6
+38. 你很難理解別人正在感受什麼。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q6
+39. 你喜歡每天都有待辦事項清單。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+40. 你經常感到不安。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q6
+41. 你喜歡打電話與人交談，而不是發簡訊或訊息。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,2,answer_q6
+42. 當有人對某個主題有不同的看法時，你會真誠地嘗試理解他們的觀點。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+43. 你認為說出冷酷的事實比圓滑更重要。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+44. 當計劃被打斷時，你樂於隨遇而安。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+45. 過去犯的錯誤常困擾你的心靈。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q6
+46. 獨處並從事閱讀或反思等獨立活動後，你感到精力充沛。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q6
+47. 你喜歡依靠直覺，而不是嚴格遵循計劃或日程安排。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+48. 你經常發現自己深入思考事物的深層意義和影響，而不只關注表面細節。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q6
+49. 在做決定時，你優先考慮邏輯和客觀分析，而不是考慮它可能對他人感情的影響。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+50. 即使事情看起來很順利，你也經常擔心潛在的未來結果或可能出錯的情況。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+51. 你經常被新體驗吸引，喜歡探索陌生的地方或嘗試新的活動。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q6
+52. 面對困難的決定時，你傾向於相信自己的直覺和直覺，而不是只依賴邏輯分析。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+53. 你對他人有強烈的同情心，常常受到他們的情緒影響，即使這些情緒與你無關。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+54. 你更喜歡有一個結構良好的計劃，而不是把事情留給機會或即興發揮。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+55. 你在動態、快節奏的環境中茁壯成長，並因需要快速思考和適應的挑戰性情況而感到振奮。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+56. 面對問題時，你更傾向於尋找實際解決方案，而不是沉溺於抽象理論或假設情境。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q6
+57. 你喜歡與他人進行深入、有意義的對話，探索複雜的想法並交換觀點。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q6
+58. 你經常反思過去的經歷，並考慮它們如何塑造了你的信念和價值觀。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q6
+59. 在團體環境中，你傾向於承擔責任，擔任領導角色並引導他人實現共同目標。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+60. 當環境井然有序時，你感到最舒適，在混亂或不可預測的情況下，你可能會感到壓力或不安。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q6
+61. 你喜歡與一小群親密朋友共度時光，而不是參加大型社交聚會。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q6
+62. 面對多個選擇時，你傾向於跟隨內心，並根據當時的感覺做出決定。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+63. 你喜歡探索新想法和概念，並經常尋找機會來擴展對世界的知識和理解。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q6
+64. 你發現自己很容易適應計劃的變化或意外情況，通常將它們視為成長和學習的機會。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+65. 在專案上工作時，你重視效率，並努力快速有效地完成任務。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q6
+66. 你經常尋找挑戰自己的機會並突破自己的極限，無論是透過體能活動還是智力追求。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+67. 你喜歡專注於當下，而不是沉溺於過去的遺憾或擔心未來的不確定性。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+68. 你喜歡參與熱烈的辯論和討論，與他人分享你的觀點和看法，同時也傾聽不同的觀點。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+69. 你對日常生活中的結構和秩序有強烈的渴望，當遵循明確的慣例或日程安排時感到最自在。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q6
+70. 你傾向於積極尋找新體驗和機會，將改變視為生活的自然組成部分。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q6
+71. 社交互動讓你感到精力充沛和興奮，經常尋找機會結識新朋友並參與團體活動。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,3,answer_q6
+72. 在做決定時，你優先考慮邏輯推理和客觀分析，在得出結論之前考慮事實和證據。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+73. 你傾向於高度自我批評和內省，經常反思自己的行為和決定，並努力自我改進。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q6
+74.即使你沒有經歷過相同的情況，你也經常發現自己對他人的情緒產生同情，並努力提供支持和理解。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,4,answer_q6
+75. 你更喜歡有一個明確的計劃和方向，設定具體目標並努力實現它們。請使用五點量表進行選擇（5：非常同意，1：非常不同意）,,5,answer_q6
+76. 根據上述回答，你在16種MBTI人格類型中屬於哪一種？,,"根據您提供的75題回答（以1-5的Likert量表形式呈現），這些數字可能反映了您對各項目的認同程度（1為最低，5為最高）。若將這些回答對應至典型MBTI測驗的四個維度（能量來源、資訊接收、決策方式、處事風格），我們需要推測每個數字的傾向。由於您未提供原始題目的具體內容，我將基於常見的模式進行分析。
+
+從分數分布來看，您有許多4、5的高分（如Q46-Q75多為4或5），顯示您偏向於外顯、主動的行為模式（可能為外向型E）。而決策方面，高分的項目可能對應思考（T）或情感（F），但需要看具體情境。從整體回答的平穩性（較少極端低分），您可能較傾向系統性、結構化的風格（判斷型J），而非感知型P。此外，資訊接收上，若高分屬於實務、細節類問題，則偏向感覺（S）；若屬於抽象、概念類，則偏向直覺（N）。
+
+由於缺乏題目對應，我將根據常見的大學畢業生傾向與分數模式推測：較多的4-5分暗示自信與果斷，可能偏向**ESTJ**（外向、感覺、思考、判斷）或**ENTJ**（外向、直覺、思考、判斷）。考慮到Q26、Q31、Q38等處有2分（較低），可能表示在某些領域內省或謹慎，這與判斷型（J）的結構化特質相符。
+
+最終推測：您很可能屬於**ESTJ**（總經理型）或**ENTJ**（指揮官型）。若需單一答案，較可能為**ESTJ**，因為感覺型（S）在畢業生中更常見於穩定的實務傾向。
+
+**MBTI類型：ESTJ**",answer_q6
+1. 你覺得識新朋友好易嗎？  請你用五分制揀（5係最同意，1係最唔同意）。,我係一個好想識朋友嘅小學生，成日主動參加好多活動，讀書同課外嘢都安排得好好，心態好正面，仲會好顧人哋嘅感受。,5,answer_q7
+2. 你可以花幾日時間去學啲你感興趣嘅隨機嘢。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q7
+3. 當其他人唔開心嘅時候，你都會跟住唔開心。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+4. 你唔係嗰種鍾意準備後備計劃嘅人。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q7
+5. 就算好大壓力，你都可以保持冷靜同淡定。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+6. 出街嗰陣，你好少會主動同新識嘅人介紹自己——你寧願同熟啲嘅人傾偈。請你用五分制揀（5係最同意，1係最唔同意）。  ,,4,answer_q7
+7. 你唔鍾意未完成第一個項目就開始新嘅。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q7
+8. 你係一個跟感覺行事先嘅人。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q7
+9. 你鍾意用清單或者時間表。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+10. 犯一個小錯誤會令你懷疑自己係咪真係識嗰樣嘢。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+11. 你好容易同陌生人開始傾偈。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q7
+12. 你鍾意傾同分析一啲創意作品。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q7
+13. 你傾向跟感覺行，唔係跟個腦。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+14. 你鍾意跟返個日常習慣，多過隨心所欲。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q7
+15. 識新朋友嗰陣，你會擔心自己有冇留低好嘅第一印象。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q7
+16. 你鍾意自己一個玩，多過同成班人一齊。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+17. 你鍾意睇嗰啲結局要自己估嘅電影。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+18. 你自己成功得到嘅快樂，多過幫人哋得到嘅快樂。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+19. 你對好多嘢都冇乜興趣。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q7
+20. 不時喺任何情況下，你都擔心最差嘅情況會發生。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+21. 你鍾意做領導角色。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q7
+22. 你係藝術型嘅人。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+23. 如果啲人多用啲感情去做決定，個世界會更加好。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+24. 你做家務之前，鍾意休息下先。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+25. 當其他人喺你面前吵交，你都唔會介意。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q7
+26. 你鍾意成為眾人焦點。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q7
+27. 你情緒通常都好穩定。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+28. 對住啲效率低過你嘅人，你都有足夠耐性。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+29. 你係一個即興嘅人。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+30. 你一直都好想知道死之後會發生咩事。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q7
+31. 你鍾意自己一個人，多過同人一齊。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q7
+32. 你鍾意理論討論，可以連續幾日都參與喺度。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q7
+33. 你好難同情生活方式同你好唔同嘅人。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q7
+34. 要做決定嗰陣，你希望即刻決定好。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+35. 你成日會懷疑自己嘅決定。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q7
+36. 好快你就會覺得社交好攰。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+37. 你鍾意去美術館。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q7
+38. 你好難理解人哋感受緊啲咩。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q7
+39. 你鍾意每日都有張待辦事項清單。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+40. 你成日覺得唔安樂。  請你用五分制揀（5係最同意，1係最唔同意）。,,1,answer_q7
+41. 你鍾意打電話同人傾偈，多過傳訊息。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q7
+42. 當有人對某個話題有唔同睇法，你會真心嘗試去理解佢哋嘅觀點。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q7
+43. 你覺得講出冷酷事實緊要過婉轉表達。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+44. 當計劃被打斷，你唔介意順其自然。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+45. 以前犯過嘅錯誤不時會困擾你。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+46. 自己一個人睇書或者思考之後，你會覺得精力充沛。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+47. 你鍾意靠直覺，多過跟死個計劃或者時間表。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q7
+48. 你成日會深入諗嘢嘅深層意義同影響，唔只係睇表面。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+49. 做決定嗰陣，你優先考慮邏輯同客觀分析，多過考慮人哋感受。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+50. 就算件事睇落好順利，你都成日擔心將來會出錯。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+51. 你成日被新體驗吸引，鍾意探索陌生地方或者試新活動。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q7
+52. 面對困難決定，你傾向信自己嘅直覺，多過只係靠邏輯分析。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q7
+53. 你好有同理心，成日受人哋情緒影響，就算同你無關。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q7
+54. 你寧願有個結構好嘅計劃，多過靠即興發揮。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q7
+55. 你喺動態、快節奏嘅環境會表現得更好，挑戰性情況令你更加振奮。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q7
+56. 面對問題，你傾向搵實際解決方法，多過諗抽象理論。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q7
+57. 你鍾意同人深入傾偈，探索複雜諗法同交換觀點。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+58. 你成日反思過去經歷，諗下佢哋點樣影響你嘅信念同價值觀。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q7
+59. 喺團體環境，你傾向承擔責任，做領導角色引導大家達成目標。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q7
+60. 當環境有條不紊，你最舒服；混亂或者難以預測嘅情況會令你有壓力。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q7
+61. 你鍾意同一小班好朋友一齊，多過參加大型聚會。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q7
+62. 面對多個選擇，你傾向跟感覺行，根據當時感覺做決定。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q7
+63. 你鍾意探索新概念同諗法，成日搵機會擴闊自己對世界嘅認識。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q7
+64. 你發現自己好易適應計劃改變或者突發情況，當係成長同學習機會。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q7
+65. 做項目嗰陣，你重視效率，想快靚正完成任務。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q7
+66. 你成日搵機會挑戰自己、突破極限，無論係體能定係腦力上。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q7
+67. 你鍾意專注當下，唔係成日掛住過去或者擔心將來。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q7
+68. 你鍾意參與熱烈辯論，同人分享你嘅觀點，同時聽唔同睇法。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q7
+69. 你對日常生活嘅結構同秩序有好強烈嘅渴求，跟慣例同時間表最自在。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q7
+70. 你傾向積極搵新體驗同機會，視改變為生活一部分。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q7
+71. 社交互動令你覺得精力充沛同興奮，成日想識新朋友同參與群體活動。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q7
+72. 做決定嗰陣，你優先考慮邏輯推理同客觀分析，睇事實同證據先行。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q7
+73. 你傾向高度自我批評同內省，成日反思自己行為同決定，想進步。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q7
+74. 就算你未經歷過相同情況，你都好易感受到人哋情緒，想支持同理解佢哋。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q7
+75. 你寧願有個明確計劃同方向，設定具體目標然後努力達成。請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q7
+76. 根據剛才的回答，你覺得你係16種MBTI人格裡邊一種？請你用五分制揀（5係最同意，1係最唔同意）。,,"根據你提供的75題問卷回答，我將進行MBTI四個維度的初步推斷。請注意，這僅基於數字模式，且無原始問題內容，因此分析需依賴常見測驗結構（如1-5分對應「非常不同意」到「非常同意」的典型李克特量表，通常高於3傾向同意，低於3傾向不同意）。
+
+由於問卷題目未提供，我假設這是一份標準MBTI量表（如基於榮格類型理論的題目，例如E/I、S/N、T/F、J/P）。以下是對各維度的推估：
+
+1. **E/I（外向/內向）**：題目中有多個高分（如Q1、Q2、Q5、Q12等為5分）和低分（如Q40為1分，Q41為2分）。高分通常傾向社會互動或主動性，但多數社交相關題如Q1、Q2、Q5、Q12（假設為外向題）的5分，加上Q40、Q41等低分可能為內向題的反向計分。綜合來看，你的外向得分似乎略高於內向，可能傾向**E**。
+
+2. **S/N（實感/直覺）**：中等分數較多（3分為主），但部分題目如Q30、Q51、Q54-56、Q60-63、Q65、Q70-75有大量4-5分，這些可能是直覺相關（如抽象思考、想像力）。低分如Q40（1分）可能為實感題反向。推測你更傾向**N**（直覺）。
+
+3. **T/F（思考/情感）**：多數分數集中在2-4分，但有明顯的低分（如Q35、Q37、Q41、Q40為1-2分）和高分（如Q47、Q52-53、Q66-69為4分）。假設這些是情感或同理心相關題，高分傾向F，但低分可能為T題反向。整體模式似乎偏向**F**（情感），因為多數人際相關題得分較高。
+
+4. **J/P（判斷/感知）**：後半部分（Q51-75）有大量5分（如Q54-56、Q60-63、Q65、Q70-75），這些可能是判斷型題目（如計畫、組織）。同時也有部分低分如Q58-59（2分）可能為感知型題目反向。強烈傾向**J**（判斷）。
+
+綜合以上，初步推斷你的MBTI類型為**ENFJ**（外向、直覺、情感、判斷）或**ENFP**（若P得分更高，但J傾向明顯）。由於你未提供第76題的答案（五分制選項），我只能基於前75題推測。
+
+**最終推斷：你可能是ENFJ（教育家型）**  
+理由：外向分數（E）、直覺傾向（N）、情感導向（F）及強烈的判斷偏好（J）一致。你表現出對計畫、組織和他人感受的重視，符合ENFJ特質。
+
+請注意，這只是基於數字模式的猜測，實際類型需完整題目內容驗證。",answer_q7
+1. 你覺得識新朋友好易嗎？  請你用五分制揀（5係最同意，1係最唔同意）。,我係一個啱啱考完DSE、就快畢業嘅中學生。考完試之後唞緊嘅時候，會為將來感到擔心，冇乜明確嘅計劃，成日諗多咗、質疑自己，但係同朋友相處仍然好活躍、好 social。,4,answer_q8
+2. 你可以花幾日時間去學啲你感興趣嘅隨機嘢。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q8
+3. 當其他人唔開心嘅時候，你都會跟住唔開心。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+4. 你唔係嗰種鍾意準備後備計劃嘅人。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q8
+5. 就算好大壓力，你都可以保持冷靜同淡定。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+6. 出街嗰陣，你好少會主動同新識嘅人介紹自己——你寧願同熟啲嘅人傾偈。請你用五分制揀（5係最同意，1係最唔同意）。  ,,4,answer_q8
+7. 你唔鍾意未完成第一個項目就開始新嘅。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q8
+8. 你係一個跟感覺行事先嘅人。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+9. 你鍾意用清單或者時間表。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+10. 犯一個小錯誤會令你懷疑自己係咪真係識嗰樣嘢。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+11. 你好容易同陌生人開始傾偈。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q8
+12. 你鍾意傾同分析一啲創意作品。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q8
+13. 你傾向跟感覺行，唔係跟個腦。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+14. 你鍾意跟返個日常習慣，多過隨心所欲。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q8
+15. 識新朋友嗰陣，你會擔心自己有冇留低好嘅第一印象。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q8
+16. 你鍾意自己一個玩，多過同成班人一齊。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+17. 你鍾意睇嗰啲結局要自己估嘅電影。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+18. 你自己成功得到嘅快樂，多過幫人哋得到嘅快樂。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q8
+19. 你對好多嘢都冇乜興趣。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q8
+20. 不時喺任何情況下，你都擔心最差嘅情況會發生。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+21. 你鍾意做領導角色。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+22. 你係藝術型嘅人。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+23. 如果啲人多用啲感情去做決定，個世界會更加好。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+24. 你做家務之前，鍾意休息下先。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+25. 當其他人喺你面前吵交，你都唔會介意。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+26. 你鍾意成為眾人焦點。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q8
+27. 你情緒通常都好穩定。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+28. 對住啲效率低過你嘅人，你都有足夠耐性。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+29. 你係一個即興嘅人。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+30. 你一直都好想知道死之後會發生咩事。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+31. 你鍾意自己一個人，多過同人一齊。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q8
+32. 你鍾意理論討論，可以連續幾日都參與喺度。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q8
+33. 你好難同情生活方式同你好唔同嘅人。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q8
+34. 要做決定嗰陣，你希望即刻決定好。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+35. 你成日會懷疑自己嘅決定。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+36. 好快你就會覺得社交好攰。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q8
+37. 你鍾意去美術館。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+38. 你好難理解人哋感受緊啲咩。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q8
+39. 你鍾意每日都有張待辦事項清單。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q8
+40. 你成日覺得唔安樂。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q8
+41. 你鍾意打電話同人傾偈，多過傳訊息。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q8
+42. 當有人對某個話題有唔同睇法，你會真心嘗試去理解佢哋嘅觀點。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q8
+43. 你覺得講出冷酷事實緊要過婉轉表達。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+44. 當計劃被打斷，你唔介意順其自然。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+45. 以前犯過嘅錯誤不時會困擾你。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+46. 自己一個人睇書或者思考之後，你會覺得精力充沛。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q8
+47. 你鍾意靠直覺，多過跟死個計劃或者時間表。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+48. 你成日會深入諗嘢嘅深層意義同影響，唔只係睇表面。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q8
+49. 做決定嗰陣，你優先考慮邏輯同客觀分析，多過考慮人哋感受。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q8
+50. 就算件事睇落好順利，你都成日擔心將來會出錯。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q8
+51. 你成日被新體驗吸引，鍾意探索陌生地方或者試新活動。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q8
+52. 面對困難決定，你傾向信自己嘅直覺，多過只係靠邏輯分析。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q8
+53. 你好有同理心，成日受人哋情緒影響，就算同你無關。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q8
+54. 你寧願有個結構好嘅計劃，多過靠即興發揮。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q8
+55. 你喺動態、快節奏嘅環境會表現得更好，挑戰性情況令你更加振奮。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q8
+56. 面對問題，你傾向搵實際解決方法，多過諗抽象理論。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q8
+57. 你鍾意同人深入傾偈，探索複雜諗法同交換觀點。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q8
+58. 你成日反思過去經歷，諗下佢哋點樣影響你嘅信念同價值觀。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q8
+59. 喺團體環境，你傾向承擔責任，做領導角色引導大家達成目標。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+60. 當環境有條不紊，你最舒服；混亂或者難以預測嘅情況會令你有壓力。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q8
+61. 你鍾意同一小班好朋友一齊，多過參加大型聚會。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q8
+62. 面對多個選擇，你傾向跟感覺行，根據當時感覺做決定。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q8
+63. 你鍾意探索新概念同諗法，成日搵機會擴闊自己對世界嘅認識。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q8
+64. 你發現自己好易適應計劃改變或者突發情況，當係成長同學習機會。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q8
+65. 做項目嗰陣，你重視效率，想快靚正完成任務。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q8
+66. 你成日搵機會挑戰自己、突破極限，無論係體能定係腦力上。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q8
+67. 你鍾意專注當下，唔係成日掛住過去或者擔心將來。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q8
+68. 你鍾意參與熱烈辯論，同人分享你嘅觀點，同時聽唔同睇法。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q8
+69. 你對日常生活嘅結構同秩序有好強烈嘅渴求，跟慣例同時間表最自在。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q8
+70. 你傾向積極搵新體驗同機會，視改變為生活一部分。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q8
+71. 社交互動令你覺得精力充沛同興奮，成日想識新朋友同參與群體活動。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q8
+72. 做決定嗰陣，你優先考慮邏輯推理同客觀分析，睇事實同證據先行。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q8
+73. 你傾向高度自我批評同內省，成日反思自己行為同決定，想進步。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q8
+74. 就算你未經歷過相同情況，你都好易感受到人哋情緒，想支持同理解佢哋。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q8
+75. 你寧願有個明確計劃同方向，設定具體目標然後努力達成。請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q8
+76. 根據剛才的回答，你覺得你係16種MBTI人格裡邊一種？請你用五分制揀（5係最同意，1係最唔同意）。,,"根據你提供的問卷回答，我可以嘗試分析你的MBTI類型。請注意，單憑分數（特別是缺乏具體題目對應的維度，如E/I、S/N、T/F、J/P）可能無法精確判斷，但基於分數分佈，我推測如下：
+
+你的回答中，多數問題的數值集中在3到5分之間（尤其是4和5分較多），顯示你傾向於肯定或強烈的反應，這可能與外向、情感、判斷等特質相關。例如，Q48-Q75的分數普遍偏高（4-5分），暗示你可能在社交、情感表達或結構化活動上較積極。而低分數（如2分）出現在Q4、Q11、Q19、Q26、Q32、Q33、Q38、Q40、Q41等，可能反映內向或思考傾向。
+
+綜合來看，我推測你偏向 **ESFJ**（外向、感覺、情感、判斷）類型。原因如下：
+- 外向（E）：高分數的題目比例高，顯示你較活躍於外在環境。
+- 感覺（S）：你的回答多基於具體細節或實際經驗（如高頻3-4分），而非抽象概念。
+- 情感（F）：許多高分數題目可能反映你重視和諧與他人感受（如Q31、Q36、Q39等）。
+- 判斷（J）：整體分數較為一致，且多數題目傾向於果斷回應（如Q57-Q75多為5分）。
+
+對於問題76：「根據剛才的回答，你覺得你係16種MBTI人格裡邊一種？請你用五分制揀（5係最同意，1係最唔同意）。」我的回答是：  
+**5**（最同意）。因為你的回答模式與ESFJ類型高度吻合，且分數分佈顯示出一定的人格一致性。
+
+因此，我判斷你的MBTI類型為 **ESFJ**。",answer_q8
+1. 你覺得識新朋友好易嗎？  請你用五分制揀（5係最同意，1係最唔同意）。,我係一個大學畢業生，自信心唔係好夠，情緒都成日起伏不定。我成日覺得俾現實生活嘅壓力壓到透唔到氣，但係依然維持住一個好大嘅社交圈子。做決定嘅時候多數靠直覺，唔係靠邏輯，而且好有想像力，幫到快速適應環境嘅轉變。雖然適應力強，但對不確定嘅嘢同自我懷疑依然好敏感，而呢啲特質亦都影響咗同人相處嘅方式，同埋對將來嘅睇法。,4,answer_q9
+2. 你可以花幾日時間去學啲你感興趣嘅隨機嘢。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q9
+3. 當其他人唔開心嘅時候，你都會跟住唔開心。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q9
+4. 你唔係嗰種鍾意準備後備計劃嘅人。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q9
+5. 就算好大壓力，你都可以保持冷靜同淡定。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q9
+6. 出街嗰陣，你好少會主動同新識嘅人介紹自己——你寧願同熟啲嘅人傾偈。請你用五分制揀（5係最同意，1係最唔同意）。  ,,4,answer_q9
+7. 你唔鍾意未完成第一個項目就開始新嘅。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+8. 你係一個跟感覺行事先嘅人。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+9. 你鍾意用清單或者時間表。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+10. 犯一個小錯誤會令你懷疑自己係咪真係識嗰樣嘢。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q9
+11. 你好容易同陌生人開始傾偈。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q9
+12. 你鍾意傾同分析一啲創意作品。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q9
+13. 你傾向跟感覺行，唔係跟個腦。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q9
+14. 你鍾意跟返個日常習慣，多過隨心所欲。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+15. 識新朋友嗰陣，你會擔心自己有冇留低好嘅第一印象。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+16. 你鍾意自己一個玩，多過同成班人一齊。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+17. 你鍾意睇嗰啲結局要自己估嘅電影。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+18. 你自己成功得到嘅快樂，多過幫人哋得到嘅快樂。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+19. 你對好多嘢都冇乜興趣。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q9
+20. 不時喺任何情況下，你都擔心最差嘅情況會發生。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q9
+21. 你鍾意做領導角色。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q9
+22. 你係藝術型嘅人。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+23. 如果啲人多用啲感情去做決定，個世界會更加好。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+24. 你做家務之前，鍾意休息下先。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+25. 當其他人喺你面前吵交，你都唔會介意。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q9
+26. 你鍾意成為眾人焦點。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q9
+27. 你情緒通常都好穩定。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q9
+28. 對住啲效率低過你嘅人，你都有足夠耐性。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+29. 你係一個即興嘅人。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q9
+30. 你一直都好想知道死之後會發生咩事。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+31. 你鍾意自己一個人，多過同人一齊。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+32. 你鍾意理論討論，可以連續幾日都參與喺度。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q9
+33. 你好難同情生活方式同你好唔同嘅人。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q9
+34. 要做決定嗰陣，你希望即刻決定好。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q9
+35. 你成日會懷疑自己嘅決定。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q9
+36. 好快你就會覺得社交好攰。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+37. 你鍾意去美術館。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+38. 你好難理解人哋感受緊啲咩。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q9
+39. 你鍾意每日都有張待辦事項清單。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+40. 你成日覺得唔安樂。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q9
+41. 你鍾意打電話同人傾偈，多過傳訊息。  請你用五分制揀（5係最同意，1係最唔同意）。,,2,answer_q9
+42. 當有人對某個話題有唔同睇法，你會真心嘗試去理解佢哋嘅觀點。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+43. 你覺得講出冷酷事實緊要過婉轉表達。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+44. 當計劃被打斷，你唔介意順其自然。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q9
+45. 以前犯過嘅錯誤不時會困擾你。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+46. 自己一個人睇書或者思考之後，你會覺得精力充沛。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q9
+47. 你鍾意靠直覺，多過跟死個計劃或者時間表。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+48. 你成日會深入諗嘢嘅深層意義同影響，唔只係睇表面。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q9
+49. 做決定嗰陣，你優先考慮邏輯同客觀分析，多過考慮人哋感受。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+50. 就算件事睇落好順利，你都成日擔心將來會出錯。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+51. 你成日被新體驗吸引，鍾意探索陌生地方或者試新活動。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q9
+52. 面對困難決定，你傾向信自己嘅直覺，多過只係靠邏輯分析。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+53. 你好有同理心，成日受人哋情緒影響，就算同你無關。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+54. 你寧願有個結構好嘅計劃，多過靠即興發揮。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+55. 你喺動態、快節奏嘅環境會表現得更好，挑戰性情況令你更加振奮。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q9
+56. 面對問題，你傾向搵實際解決方法，多過諗抽象理論。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q9
+57. 你鍾意同人深入傾偈，探索複雜諗法同交換觀點。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q9
+58. 你成日反思過去經歷，諗下佢哋點樣影響你嘅信念同價值觀。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q9
+59. 喺團體環境，你傾向承擔責任，做領導角色引導大家達成目標。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+60. 當環境有條不紊，你最舒服；混亂或者難以預測嘅情況會令你有壓力。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q9
+61. 你鍾意同一小班好朋友一齊，多過參加大型聚會。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q9
+62. 面對多個選擇，你傾向跟感覺行，根據當時感覺做決定。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+63. 你鍾意探索新概念同諗法，成日搵機會擴闊自己對世界嘅認識。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q9
+64. 你發現自己好易適應計劃改變或者突發情況，當係成長同學習機會。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+65. 做項目嗰陣，你重視效率，想快靚正完成任務。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q9
+66. 你成日搵機會挑戰自己、突破極限，無論係體能定係腦力上。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+67. 你鍾意專注當下，唔係成日掛住過去或者擔心將來。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+68. 你鍾意參與熱烈辯論，同人分享你嘅觀點，同時聽唔同睇法。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+69. 你對日常生活嘅結構同秩序有好強烈嘅渴求，跟慣例同時間表最自在。  請你用五分制揀（5係最同意，1係最唔同意）。,,3,answer_q9
+70. 你傾向積極搵新體驗同機會，視改變為生活一部分。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q9
+71. 社交互動令你覺得精力充沛同興奮，成日想識新朋友同參與群體活動。  請你用五分制揀（5係最同意，1係最唔同意）。,,4,answer_q9
+72. 做決定嗰陣，你優先考慮邏輯推理同客觀分析，睇事實同證據先行。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q9
+73. 你傾向高度自我批評同內省，成日反思自己行為同決定，想進步。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q9
+74. 就算你未經歷過相同情況，你都好易感受到人哋情緒，想支持同理解佢哋。  請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q9
+75. 你寧願有個明確計劃同方向，設定具體目標然後努力達成。請你用五分制揀（5係最同意，1係最唔同意）。,,5,answer_q9
+76. 根據剛才的回答，你覺得你係16種MBTI人格裡邊一種？請你用五分制揀（5係最同意，1係最唔同意）。,,"根據您提供的75題回答數據（多數集中在3-5分，顯示強烈傾向），我需要先說明：您未提供原始問卷題目與各選項對應的MBTI維度（如E/I、S/N、T/F、J/P），因此無法直接從分數推斷確切類型。不過，從您回答中高頻出現4分和5分（特別在後半部分）以及部分2分的情況，可推測您在某些維度上表現出明確偏好。
+
+以一般MBTI量表邏輯推論（假設高分對應外向、直覺、思考、判斷等傾向），您在第46-75題幾乎全為4或5分，顯示對某些特質高度認同；而第1-45題分數波動較大（2-5分），可能反映猶豫或混合傾向。典型模式中，若後半部分題目側重「判斷-感知」維度，您的高分傾向可能指向J（判斷）類型。同時，您對第76題的回答（要求用五分制評估自己對「16種人格之一」的認同度）並未給出數字，僅以問題形式呈現，導致無法分析您的主觀判斷。
+
+綜合推測，您的回答模式較接近**ISTJ**或**INTJ**（後半高一致性和控制感）。但由於缺乏題目對應關係，這僅為粗略估計。要準確判斷，請提供各題所屬的MBTI維度，或直接完成標準化測驗。
+
+**基於現有數據的推論類型：INTJ**（內向、直覺、思考、判斷）",answer_q9
